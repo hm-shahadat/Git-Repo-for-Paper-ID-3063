@@ -1,0 +1,15 @@
+model,params,fold3,fold5,mean
+RF,"{'max_depth': 8, 'min_samples_leaf': 100, 'max_features': 0.5}",0.16916137037214607,0.16057618291396175,0.1648687766430539
+RF,"{'max_depth': 10, 'min_samples_leaf': 50, 'max_features': 0.5}",0.17130168584495686,0.1616553940314011,0.166478539938179
+RF,"{'max_depth': 8, 'min_samples_leaf': 100, 'max_features': 'sqrt'}",0.16770845442513987,0.15481891091752426,0.16126368267133206
+RF,"{'max_depth': 8, 'min_samples_leaf': 50, 'max_features': 0.5}",0.170401752278246,0.1609372094059317,0.16566948084208885
+RF,"{'max_depth': 12, 'min_samples_leaf': 100, 'max_features': 0.5}",0.16925021165387746,0.1616826136321576,0.16546641264301754
+RF,"{'max_depth': 12, 'min_samples_leaf': 50, 'max_features': 'sqrt'}",0.1693627363123651,0.16079612048919667,0.16507942840078088
+XGB,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 0.8, 'min_child_weight': 1}",0.17077493993677803,0.16107049321200023,0.16592271657438912
+XGB,"{'n_estimators': 300, 'max_depth': 7, 'learning_rate': 0.05, 'colsample_bytree': 0.8, 'min_child_weight': 50}",0.17097555212407212,0.15915741124749097,0.16506648168578153
+XGB,"{'n_estimators': 200, 'max_depth': 5, 'learning_rate': 0.05, 'colsample_bytree': 0.6, 'min_child_weight': 1}",0.17212835304847046,0.16122677951931746,0.16667756628389396
+XGB,"{'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.03, 'colsample_bytree': 1.0, 'min_child_weight': 50}",0.17212008047270147,0.16281463989005696,0.1674673601813792
+XGB,"{'n_estimators': 150, 'max_depth': 5, 'learning_rate': 0.03, 'colsample_bytree': 1.0, 'min_child_weight': 50}",0.17234287832458706,0.1612766020726054,0.16680974019859623
+XGB,"{'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.08, 'colsample_bytree': 0.8, 'min_child_weight': 50}",0.16628693389982546,0.15461975392114538,0.16045334391048544
+XGB,"{'n_estimators': 300, 'max_depth': 7, 'learning_rate': 0.08, 'colsample_bytree': 0.6, 'min_child_weight': 10}",0.16504966709360092,0.15456646935163826,0.1598080682226196
+XGB,"{'n_estimators': 200, 'max_depth': 5, 'learning_rate': 0.03, 'colsample_bytree': 0.8, 'min_child_weight': 1}",0.17285849792492014,0.16176768674542966,0.16731309233517488

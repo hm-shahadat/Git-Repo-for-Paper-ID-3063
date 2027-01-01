@@ -1,0 +1,6 @@
+control,k,median_interp_mean,median_interp_min,median_interp_max,real_normal_day_mean,real_normal_day_min,real_normal_day_max,n_volatility_mean,n_volatility_min,n_volatility_max
+random_all,2,0.29175,0.086,0.612,0.16655,0.05,0.368,0.55,0,2
+random_all,3,0.42919999999999997,0.127,0.701,0.23024999999999998,0.065,0.414,1.1,0,3
+random_all,5,0.5317999999999999,0.264,0.896,0.29769999999999996,0.164,0.55,1.2,0,3
+random_all,8,0.764,0.389,0.974,0.4244,0.292,0.598,2.1,1,4
+random_top10,5,0.74125,0.443,0.903,0.41135,0.267,0.602,2.2,1,4
